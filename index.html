@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow</title>
+  </head>
+  <body>
+    <header>
+      <h1>TaskFlow</h1>
+      <nav>
+        <ul>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#tasks">My Tasks</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2>Profile</h2>
+        <p>Logged in as: <strong>Nahom</strong></p>
+      </section>
+    </header>
+
+    <main>
+      <section id="dashboard">
+        <h2>Dashboard</h2>
+
+        <article>
+          <h3>Total Tasks</h3>
+          <p>15</p>
+        </article>
+
+        <article>
+          <h3>Completed Tasks</h3>
+          <p>7</p>
+        </article>
+
+        <article>
+          <h3>Pending Tasks</h3>
+          <p>5</p>
+        </article>
+
+        <article>
+          <h3>Overdue Tasks</h3>
+          <p>3</p>
+        </article>
+      </section>
+      <section id="add-task">
+        <h2>Add New Task</h2>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Task Details</legend>
+
+            <label for="task-title">Task Title</label>
+            <input type="text" id="task-title" name="task-title" required />
+
+            <label for="task-description">Description</label>
+            <textarea
+              id="task-description"
+              name="task-description"
+              rows="4"
+            ></textarea>
+
+            <label for="due-date">Due Date</label>
+            <input type="date" id="due-date" name="due-date" />
+          </fieldset>
+
+          <fieldset>
+            <legend>Task Settings</legend>
+
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority">
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+            </select>
+
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option value="personal">Personal</option>
+              <option value="education">Education</option>
+              <option value="work">Work</option>
+              <option value="health">Health</option>
+              <option value="other">Other</option>
+            </select>
+
+            <label for="status">Status</label>
+            <select id="status" name="status">
+              <option value="pending">Pending</option>
+              <option value="in-progress">In Progress</option>
+              <option value="completed">Completed</option>
+            </select>
+
+            <input type="checkbox" id="reminder" name="reminder" />
+            <label for="reminder">Set a reminder</label>
+          </fieldset>
+
+          <button type="submit">Add Task</button>
+        </form>
+      </section>
+      <section id="tasks">
+        <h2>My Tasks</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Done</th>
+              <th>Title</th>
+              <th>Description</th>
+              <th>Due Date</th>
+              <th>Priority</th>
+              <th>Category</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <input type="checkbox" id="done-1" name="done-1" />
+                <label for="done-1">Done</label>
+              </td>
+              <td>Finish HTML assignment</td>
+              <td>Build the TaskFlow page structure using HTML only.</td>
+              <td><time datetime="2026-12-11">Dec 11, 2026</time></td>
+              <td>High</td>
+              <td>Education</td>
+              <td>In Progress</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="checkbox" id="done-2" name="done-2" />
+                <label for="done-2">Done</label>
+              </td>
+              <td>Morning workout</td>
+              <td>30 minutes of running and stretching.</td>
+              <td><time datetime="2026-12-12">Dec 12, 2026</time></td>
+              <td>Medium</td>
+              <td>Health</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="checkbox" id="done-3" name="done-3" />
+                <label for="done-3">Done</label>
+              </td>
+              <td>Team meeting notes</td>
+              <td>Write and share notes from the weekly team meeting.</td>
+              <td><time datetime="2026-12-09">Dec 9, 2026</time></td>
+              <td>High</td>
+              <td>Work</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="checkbox" id="done-4" name="done-4" checked />
+                <label for="done-4">Done</label>
+              </td>
+              <td>Call family</td>
+              <td>Weekly call with family back home.</td>
+              <td><time datetime="2026-12-10">Dec 10, 2026</time></td>
+              <td>Low</td>
+              <td>Personal</td>
+              <td>Completed</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="checkbox" id="done-5" name="done-5" />
+                <label for="done-5">Done</label>
+              </td>
+              <td>Buy notebooks</td>
+              <td>Get two notebooks for bootcamp notes.</td>
+              <td><time datetime="2026-12-14">Dec 14, 2026</time></td>
+              <td>Low</td>
+              <td>Other</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="categories">
+        <h2>Categories</h2>
+
+        <article>
+          <h3>Personal</h3>
+          <p>
+            Daily activities and personal responsibilities, like calling family
+            or paying bills.
+          </p>
+        </article>
+
+        <article>
+          <h3>Education</h3>
+          <p>
+            Assignments, studying and academic activities, like exam revision.
+          </p>
+        </article>
+
+        <article>
+          <h3>Work</h3>
+          <p>
+            Professional tasks and work-related responsibilities, like meetings
+            and reports.
+          </p>
+        </article>
+
+        <article>
+          <h3>Health</h3>
+          <p>
+            Exercise, fitness and health-related activities, like a morning
+            workout.
+          </p>
+        </article>
+
+        <article>
+          <h3>Other</h3>
+          <p>
+            Activities that do not fit the categories above, like shopping and
+            errands.
+          </p>
+        </article>
+      </section>
+      <section id="search">
+        <h2>Search and Filter Tasks</h2>
+
+        <form action="#" method="get">
+          <label for="search-input">Search tasks by name</label>
+          <input
+            type="search"
+            id="search-input"
+            name="search"
+            placeholder="Search tasks..."
+          />
+
+          <label for="filter-category">Category</label>
+          <select id="filter-category" name="filter-category">
+            <option value="all">All</option>
+            <option value="personal">Personal</option>
+            <option value="education">Education</option>
+            <option value="work">Work</option>
+            <option value="health">Health</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="filter-status">Status</label>
+          <select id="filter-status" name="filter-status">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="in-progress">In Progress</option>
+            <option value="completed">Completed</option>
+          </select>
+
+          <button type="submit">Search</button>
+        </form>
+      </section>
+    </main>
+    <footer id="about">
+      <h2>About TaskFlow</h2>
+      <p>
+        TaskFlow is a simple personal task manager built during the CSEC HTML
+        Bootcamp.
+      </p>
+      <p>Developed by Nahom</p>
+      <p>
+        Contact:
+        <a href="mailto:endlesscryptos@gmail.com">endlesscryptos@gmail.com</a>
+      </p>
+      <p>&copy; 2026 TaskFlow. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
