@@ -536,12 +536,59 @@ body {
     align-items: flex-start;
   }
 }
+
 /* ========== 12. DESKTOP LAYOUT ========== */
 @media (min-width: 1024px) {
   .workspace {
     display: grid;
     grid-template-columns: 2fr 3fr;
+    grid-template-areas: "form tasks";
     gap: var(--space-lg);
     align-items: start;
   }
+
+  .form-section {
+    grid-area: form;
+  }
+
+  .tasks-section {
+    grid-area: tasks;
+  }
+}
+
+/* ========== 13. POLISH ========== */
+.form-group input:hover:not(:focus),
+.form-group select:hover:not(:focus),
+.form-group textarea:hover:not(:focus) {
+  border-color: var(--color-muted);
+}
+
+input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+/* ========== 14. BONUS ========== */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 768px) {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+.task-card.is-overdue {
+  border-left-color: #dc2626;
+  background-color: #fff7f7;
+}
+
+.badge-overdue {
+  background-color: #dc2626;
+  color: #ffffff;
 }
