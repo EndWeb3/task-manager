@@ -536,3 +536,12 @@ body {
     align-items: flex-start;
   }
 }
+/* ========== 12. DESKTOP LAYOUT ========== */
+@media (min-width: 1024px) {
+  .workspace {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: var(--space-lg);
+    align-items: start;
+  }
+}
