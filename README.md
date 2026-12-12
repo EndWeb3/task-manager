@@ -22,6 +22,8 @@ Styled with an external stylesheet (`css/style.css`) using CSS variables, Flexbo
 
 Bonus features: sticky header, smooth scrolling, overdue task style, named grid areas.
 
+The task list was changed from a table to `<article>` cards (same content) so it fits phones without sideways scrolling, as required in section 5.5.
+
 ## Screenshots
 
 ### Desktop
