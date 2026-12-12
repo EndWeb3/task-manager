@@ -1,8 +1,12 @@
 # TaskFlow – Personal Task Manager
 
-Stage 1 of the CSEC HTML Bootcamp project: the HTML structure of a to-do list web app.
+A to-do list web app built during the CSEC Bootcamp with HTML5 and CSS3 (no JavaScript yet).
 
-## Sections
+Developer: Nahom
+
+## Stage 1 – HTML
+
+Semantic HTML5 structure of the page, with these sections:
 
 - Header and navigation
 - Dashboard overview
@@ -11,10 +15,6 @@ Stage 1 of the CSEC HTML Bootcamp project: the HTML structure of a to-do list we
 - Task categories
 - Search and filter
 - Footer
-
-Built with HTML5 only (no CSS or JavaScript yet).
-
-Developer: Nahom
 
 ## Stage 2 – CSS
 
