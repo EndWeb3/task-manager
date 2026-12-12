@@ -488,3 +488,51 @@ body {
     flex: 2;
   }
 }
+/* ========== 11. FOOTER ========== */
+.site-footer {
+  margin-top: var(--space-lg);
+  padding: var(--space-lg) var(--space-md);
+  background-color: var(--color-text);
+  color: #f9fafb;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.site-footer h2 {
+  margin: 0 0 var(--space-sm);
+  font-size: 1.1rem;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
+
+.site-footer a {
+  color: #a5b4fc;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: #ffffff;
+  outline: none;
+}
+
+.footer-copy {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+@media (min-width: 768px) {
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
