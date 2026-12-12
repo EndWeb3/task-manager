@@ -422,3 +422,69 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+/* ========== 9. CATEGORIES ========== */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.category-card {
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.category-card h3 {
+  margin: 0 0 var(--space-sm);
+  color: var(--accent);
+}
+
+.category-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.category-personal {
+  --accent: #db2777;
+}
+.category-education {
+  --accent: #2563eb;
+}
+.category-work {
+  --accent: #d97706;
+}
+.category-health {
+  --accent: #059669;
+}
+.category-other {
+  --accent: #7c3aed;
+}
+/* ========== 10. SEARCH & FILTER ========== */
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 768px) {
+  .search-form {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  .search-form .form-group {
+    flex: 1;
+  }
+
+  .search-form .search-group {
+    flex: 2;
+  }
+}

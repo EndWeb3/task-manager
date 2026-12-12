@@ -269,79 +269,87 @@
           </article>
         </div>
       </section>
-      <section id="categories">
+      <section id="categories" class="categories-section">
         <h2>Categories</h2>
 
-        <article>
-          <h3>Personal</h3>
-          <p>
-            Daily activities and personal responsibilities, like calling family
-            or paying bills.
-          </p>
-        </article>
+        <div class="category-grid">
+          <article class="category-card category-personal">
+            <h3>Personal</h3>
+            <p>
+              Daily activities and personal responsibilities, like calling
+              family or paying bills.
+            </p>
+          </article>
 
-        <article>
-          <h3>Education</h3>
-          <p>
-            Assignments, studying and academic activities, like exam revision.
-          </p>
-        </article>
+          <article class="category-card category-education">
+            <h3>Education</h3>
+            <p>
+              Assignments, studying and academic activities, like exam revision.
+            </p>
+          </article>
 
-        <article>
-          <h3>Work</h3>
-          <p>
-            Professional tasks and work-related responsibilities, like meetings
-            and reports.
-          </p>
-        </article>
+          <article class="category-card category-work">
+            <h3>Work</h3>
+            <p>
+              Professional tasks and work-related responsibilities, like
+              meetings and reports.
+            </p>
+          </article>
 
-        <article>
-          <h3>Health</h3>
-          <p>
-            Exercise, fitness and health-related activities, like a morning
-            workout.
-          </p>
-        </article>
+          <article class="category-card category-health">
+            <h3>Health</h3>
+            <p>
+              Exercise, fitness and health-related activities, like a morning
+              workout.
+            </p>
+          </article>
 
-        <article>
-          <h3>Other</h3>
-          <p>
-            Activities that do not fit the categories above, like shopping and
-            errands.
-          </p>
-        </article>
+          <article class="category-card category-other">
+            <h3>Other</h3>
+            <p>
+              Activities that do not fit the categories above, like shopping and
+              errands.
+            </p>
+          </article>
+        </div>
       </section>
-      <section id="search">
+      <section id="search" class="search-section">
         <h2>Search and Filter Tasks</h2>
 
-        <form action="#" method="get">
-          <label for="search-input">Search tasks by name</label>
-          <input
-            type="search"
-            id="search-input"
-            name="search"
-            placeholder="Search tasks..."
-          />
+        <form action="#" method="get" class="search-form">
+          <div class="form-group search-group">
+            <label for="search-input">Search tasks by name</label>
+            <input
+              type="search"
+              id="search-input"
+              name="search"
+              placeholder="Search tasks..."
+            />
+          </div>
 
-          <label for="filter-category">Category</label>
-          <select id="filter-category" name="filter-category">
-            <option value="all">All</option>
-            <option value="personal">Personal</option>
-            <option value="education">Education</option>
-            <option value="work">Work</option>
-            <option value="health">Health</option>
-            <option value="other">Other</option>
-          </select>
+          <div class="form-group">
+            <label for="filter-category">Category</label>
+            <select id="filter-category" name="filter-category">
+              <option value="all">All</option>
+              <option value="personal">Personal</option>
+              <option value="education">Education</option>
+              <option value="work">Work</option>
+              <option value="health">Health</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
 
-          <label for="filter-status">Status</label>
-          <select id="filter-status" name="filter-status">
-            <option value="all">All</option>
-            <option value="pending">Pending</option>
-            <option value="in-progress">In Progress</option>
-            <option value="completed">Completed</option>
-          </select>
+          <div class="form-group">
+            <label for="filter-status">Status</label>
+            <select id="filter-status" name="filter-status">
+              <option value="all">All</option>
+              <option value="pending">Pending</option>
+              <option value="in-progress">In Progress</option>
+              <option value="completed">Completed</option>
+            </select>
+          </div>
 
-          <button type="submit">Search</button>
+          <button type="submit" class="btn btn-primary">Search</button>
         </form>
       </section>
     </main>
